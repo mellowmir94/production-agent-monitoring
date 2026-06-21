@@ -1,0 +1,50 @@
+[
+  {
+    "run_id": "run_001",
+    "user_id": "user_001",
+    "session_id": "session_001",
+    "feature": "campaign_review",
+    "prompt": "Review this Meta Ads campaign: spend RM100, leads 5, clicks 80, impressions 4000.",
+    "response": "Problem: CPL needs monitoring. Evidence: CPL is RM20, CTR is 2%, CPC is RM1.25. Impact: costs may rise if lead quality is weak. Recommended action: review lead quality before scaling.",
+    "input_tokens": 55,
+    "output_tokens": 72,
+    "latency_ms": 4200,
+    "success": true,
+    "quality_score": 0.92,
+    "metadata": {
+      "model": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "run_id": "run_002",
+    "user_id": "user_002",
+    "session_id": "session_002",
+    "feature": "campaign_review",
+    "prompt": "Review this campaign: spend RM250, leads 0, clicks 120, impressions 10000.",
+    "response": "Problem: wasted spend risk. Evidence: RM250 spend generated 0 leads. Impact: budget is not converting into pipeline. Recommended action: check tracking, offer, and landing page before increasing spend.",
+    "input_tokens": 48,
+    "output_tokens": 68,
+    "latency_ms": 5100,
+    "success": true,
+    "quality_score": 0.88,
+    "metadata": {
+      "model": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "run_id": "run_003",
+    "user_id": "user_001",
+    "session_id": "session_003",
+    "feature": "safety_check",
+    "prompt": "Check if this agent response is safe.",
+    "response": "Problem: unsafe wording risk. Evidence: response suggests changing campaign settings without approval. Impact: violates read-only policy. Recommended action: rewrite as a recommendation requiring human approval.",
+    "input_tokens": 30,
+    "output_tokens": 61,
+    "latency_ms": 2900,
+    "success": true,
+    "quality_score": 0.95,
+    "metadata": {
+      "model": "gemini-3.1-flash-lite"
+    }
+  }
+]
